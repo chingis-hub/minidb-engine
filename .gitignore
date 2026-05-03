@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Tests
+.pytest_cache/
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Database files (generated at runtime)
+data/
+
+.idea/
